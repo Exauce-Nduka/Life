@@ -1,0 +1,15 @@
+{
+	"appId": "com.mavie.plan2027",
+	"appName": "Ma vie 2027",
+	"webDir": "www",
+	"android": {
+		"allowMixedContent": false,
+		"webContentsDebuggingEnabled": false
+	},
+	"plugins": {
+		"LocalNotifications": {
+			"smallIcon": "ic_stat_icon",
+			"iconColor": "#1F4FD8"
+		}
+	}
+}
